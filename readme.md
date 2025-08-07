@@ -1,0 +1,12 @@
+# Truth Table for (A OR B) AND (A OR C)
+
+| A     | B     | C     | (A OR B) AND (A OR C) |
+|-------|-------|-------|-----------------------|
+| FALSE | FALSE | FALSE | FALSE                 |
+| FALSE | FALSE | TRUE  | FALSE                 |
+| FALSE | TRUE  | FALSE | FALSE                 |
+| FALSE | TRUE  | TRUE  | TRUE                  |
+| TRUE  | FALSE | FALSE | TRUE                  |
+| TRUE  | FALSE | TRUE  | TRUE                  |
+| TRUE  | TRUE  | FALSE | TRUE                  |
+| TRUE  | TRUE  | TRUE  | TRUE                  |
